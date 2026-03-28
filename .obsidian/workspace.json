@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "memory-record.md",
+                "file": "AI 开发工具.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "memory-record"
+              "title": "AI 开发工具"
             }
           }
         ]
@@ -199,9 +199,13 @@
   },
   "active": "d9ba8b9f8339f278",
   "lastOpenFiles": [
-    "AI 开发工具.md",
     "AI-usage-notes.md",
     "memory-record.md",
+    "Pasted image 20260328161156.png",
+    "attachments",
+    "Pasted image 20260328154349.png",
+    "Pasted image 20260328154214.png",
+    "AI 开发工具.md",
     "未命名",
     "user_preferences.md",
     "AI学习/记忆记录.md",
